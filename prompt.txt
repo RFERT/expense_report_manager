@@ -1,0 +1,15 @@
+Please extract the following JSON structure from the provided image. Fields and formats:
+
+- type_document: one of ["restaurant", "transport", "hôtel", "autre"] or null
+- fournisseur: string or null
+- date: string formatted DD/MM/YYYY or null
+- montant_ttc: decimal number (e.g. 12.50) or null
+- tva: decimal number or null
+- devise: currency code, default "EUR"
+- description: short text or null
+- confiance: one of ["haute", "moyen", "basse"]
+
+Provide a plain JSON object with these keys. If a value cannot be read, set it to null.
+
+Example output:
+{"type_document":"restaurant","fournisseur":"Bistrot Paul","date":"12/05/2025","montant_ttc":45.20,"tva":7.53,"devise":"EUR","description":"déjeuner client","confiance":"haute"}

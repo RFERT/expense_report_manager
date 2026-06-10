@@ -1,0 +1,50 @@
+:root {
+  --bg: #0f1724;
+  --card: #111827;
+  --text: #e6eef8;
+  --muted: #9aa8bf;
+}
+body {
+  font-family:
+    Inter,
+    Segoe UI,
+    Arial;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 24px;
+}
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.upload-area {
+  display: inline-block;
+  padding: 12px 18px;
+  border: 1px dashed var(--muted);
+  cursor: pointer;
+}
+#preview img {
+  max-width: 320px;
+  margin-top: 12px;
+  display: block;
+}
+label {
+  display: block;
+  margin: 8px 0;
+}
+input,
+select,
+button {
+  display: block;
+  padding: 8px;
+  margin-top: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.ok {
+  color: lightgreen;
+}
+.error {
+  color: #ff7b7b;
+}
